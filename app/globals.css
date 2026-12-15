@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+/*
+ * Tema de la app, con los colores del logo de myTask. Cada valor genera sus clases:
+ * --color-brand → bg-brand, text-brand, border-brand…  Los estilos de cada pieza van en su componente.
+ */
+@theme {
+  --font-sans: "Inter", "Segoe UI Variable", "Segoe UI", system-ui, -apple-system, sans-serif;
+
+  /* Superficies y textos */
+  --color-canvas: #f4f6fb;
+  --color-surface: #ffffff;
+  --color-soft: #f3f5fb;
+  --color-line: #e1e5ef;
+  --color-ink: #171f31;
+  --color-muted: #5d6577;
+
+  /* Marca: azul del logo. El verde indica lo completado. Los tonos oscuros dan contraste a los textos. */
+  --color-brand: #0058f9;
+  --color-brand-strong: #0043bd;
+  --color-brand-soft: #e2ebff;
+  --color-leaf: #00a02a;
+  --color-leaf-strong: #0b6b1c;
+  --color-leaf-soft: #dcf7e0;
+
+  /* Significado */
+  --color-warning: #8a5a00;
+  --color-warning-soft: #fff3d6;
+  --color-danger: #c0362c;
+  --color-danger-soft: #fde8e6;
+  --color-story: #006b8c;
+  --color-story-soft: #dff4fb;
+
+  --radius-card: 16px;
+  --radius-panel: 12px;
+  --radius-control: 10px;
+  --shadow-popover: 0 12px 32px rgb(20 20 30 / 0.14);
+}
+
+/* Solo elementos HTML, nunca clases: las clases de Tailwind siempre les ganan. */
+@layer base {
+  :root { color-scheme: light; }
+  body { @apply min-h-screen bg-canvas font-sans text-ink antialiased; }
+  a { @apply text-brand hover:underline; }
+  code { @apply rounded-lg bg-soft px-1.5 py-0.5 text-sm; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-brand; }
+}

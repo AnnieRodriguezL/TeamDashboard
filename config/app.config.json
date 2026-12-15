@@ -1,0 +1,79 @@
+{
+  "locale": "es-CO",
+  "timezone": "America/Bogota",
+  "workweek": {
+    "monday": { "hours": 8.5, "start": "08:30", "end": "18:00" },
+    "tuesday": { "hours": 8.5, "start": "08:30", "end": "18:00" },
+    "wednesday": { "hours": 8.5, "start": "08:30", "end": "18:00" },
+    "thursday": { "hours": 8.5, "start": "08:30", "end": "18:00" },
+    "friday": { "hours": 8, "start": "08:00", "end": "17:00" },
+    "saturday": { "hours": 0, "start": "08:00", "end": "17:00" },
+    "sunday": { "hours": 0, "start": "08:00", "end": "17:00" }
+  },
+  "process": {
+    "types": { "bug": "Bug", "story": "User Story", "task": "Task" },
+    "states": {
+      "planning": "1. En Planeacion",
+      "inProgress": "2. En Curso",
+      "delivered": "3. Entregado",
+      "closed": "4. Cerrado",
+      "removed": "X. Removido"
+    },
+    "activityTypes": ["Bug", "User Story"],
+    "activityStates": ["Planeación", "En curso", "Entregado"],
+    "taskFinalState": "4. Cerrado",
+    "taskActivity": "4. Desarrollo",
+    "taskSubActivity": "N/A",
+    "devTags": ["En Dev", "En Frontend", "En Backend"],
+    "qaTag": "En QA",
+    "qaStage": "08. Pruebas en QA",
+    "dailyTaskPrefix": "Actividades"
+  },
+  "pullRequestTemplate": {
+    "changes": "Descripción del cambio",
+    "tests": "Pruebas realizadas"
+  },
+  "azure": {
+    "baseUrl": "https://dev.azure.com",
+    "apiVersion": "7.1",
+    "commentsApiVersion": "7.1-preview.4",
+    "activityWindowDays": 180,
+    "batchSize": 200,
+    "teamPageSize": 500,
+    "customFields": {
+      "stage": "Custom.Etapa",
+      "qaAssignee": "Custom.QAAsignado",
+      "subActivity": "Custom.SubActividad",
+      "deliveredDate": "Custom.FechadeEntregaReal"
+    }
+  },
+  "google": {
+    "authorizeUrl": "https://accounts.google.com/o/oauth2/v2/auth",
+    "tokenUrl": "https://oauth2.googleapis.com/token",
+    "calendarApiUrl": "https://www.googleapis.com/calendar/v3",
+    "calendarScope": "https://www.googleapis.com/auth/calendar.readonly",
+    "calendarId": "primary",
+    "ignoredEventTypes": ["outOfOffice", "workingLocation", "focusTime"]
+  },
+  "ripor": {
+    "connectorFile": "ripor-mcp.mjs",
+    "timeoutMs": 90000,
+    "taskId": 3036,
+    "taskName": "Tarea Personalizada",
+    "minHours": 1,
+    "minDescriptionLength": 50,
+    "defaultTransport": "trabajo_remoto",
+    "favoriteTransports": ["trabajo_remoto", "vehiculo_particular"]
+  },
+  "evidence": { "maxFileMb": 20 },
+  "ui": {
+    "defaultTaskTitle": "Solucion frontend",
+    "notifyActions": ["se reasigna", "se entrega para pruebas", "se da solución a", "se pasa a revisión"]
+  },
+  "http": { "timeoutMs": 60000 },
+  "storage": { "dataDir": ".data", "docsDir": "docs" },
+  "docs": [
+    { "id": "proyecto", "file": "PROYECTO.md", "label": "Qué hace la app" },
+    { "id": "guia", "file": "GUIA-DESARROLLADORES.md", "label": "Guía para desarrolladores" }
+  ]
+}
