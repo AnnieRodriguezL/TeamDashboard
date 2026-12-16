@@ -90,7 +90,8 @@ El detalle de cada capa, las reglas de código y cómo agregar funcionalidades e
 
 ### 3. Tarea de bug en Azure DevOps
 - Pegas el **PR**. La app toma el bug asociado como padre y arma la descripción con las secciones
-  *Descripción del cambio* y *Pruebas realizadas* del PR.
+  *Descripción* y *Testing* de la plantilla del PR
+  (de *Testing* solo toma las casillas marcadas).
 - Crea la **Task** con todos los campos obligatorios (sprint, área, horas, fechas, actividad), asignada a ti,
   la **cierra** y anota el bug en tu **tarea diaria**.
 - Puedes adjuntar **imágenes de prueba**: se publican en la *Discusión* de la tarea creada.
