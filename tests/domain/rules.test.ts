@@ -38,10 +38,25 @@ describe("pull requests", () => {
   it.each([["252167", 252167], ["#12", 12], ["https://x/pullrequest/34?a=1", 34], ["abc", null], ["", null]])(
     "lee el id de «%s»", (input, id) => expect(parsePullRequestId(input)).toBe(id));
   it("lee las secciones de la plantilla", () => {
-    const markdown = "# 🧩 Descripción del cambio\nSe corrige **X**\n\n**Pruebas realizadas:** local\n- ok\n## Otro\nno";
+    const markdown = "# 🧩 Descripción\nSe corrige **X**\n\n**Testing:** local\n- ok\n## Otro\nno";
     const { pullRequestTemplate: template } = config;
     expect(readSection(markdown, template.changes, template)).toBe("Se corrige X");
     expect(readSection(markdown, template.tests, template)).toBe("local\n- ok");
+  });
+  it("lee la plantilla del repositorio sin comentarios ni casillas sin marcar", () => {
+    const markdown = [
+      "## Descripción", "<!-- ¿Qué cambió y por qué?\nResumen. -->", "Se corrige el filtro de fechas", "",
+      "## Work Items vinculados", "<!-- Usa formato AB#ID -->", "AB#123", "",
+      "## Tipo de cambio", "- [x] 🐛 Bug fix", "",
+      "## Testing", "", "- [x] Probado en navegador (Chrome + Edge mínimo)", "- [ ] Tests unitarios agregados/actualizados",
+      "- [X] Flujo completo probado end-to-end manualmente", "",
+      "## Screenshots / Videos (si aplica UI)", "<!-- Capturas -->",
+    ].join("\n");
+    const { pullRequestTemplate: template } = config;
+    expect(readSection(markdown, template.changes, template)).toBe("Se corrige el filtro de fechas");
+    expect(readSection(markdown, template.tests, template))
+      .toBe("- Probado en navegador (Chrome + Edge mínimo)\n- Flujo completo probado end-to-end manualmente");
+    expect(readSection("## Testing\n- [ ] nada", template.tests, template)).toBe("");
   });
 });
 

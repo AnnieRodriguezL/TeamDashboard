@@ -30,8 +30,8 @@
     "dailyTaskPrefix": "Actividades"
   },
   "pullRequestTemplate": {
-    "changes": "Descripción del cambio",
-    "tests": "Pruebas realizadas"
+    "changes": "Descripción",
+    "tests": "Testing"
   },
   "azure": {
     "baseUrl": "https://dev.azure.com",
