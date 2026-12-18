@@ -7,7 +7,7 @@ const preview: Preview = {
     backgrounds: {
       default: "canvas",
       values: [
-        { name: "canvas", value: "#f4f6fb" },
+        { name: "canvas", value: "#f4f8fb" },
         { name: "surface", value: "#ffffff" },
       ],
     },

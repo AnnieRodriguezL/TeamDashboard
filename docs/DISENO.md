@@ -1,24 +1,28 @@
 # Diseño de TeamDashboard
 
-Diseño de las pantallas del MVP (HU 1.3), hecho en **Google Stitch** a partir del tema que ya usa la app. Sirve de referencia para implementar cada pantalla con las piezas base de `src/ui/components/ui` (ver [CODING_STANDARDS.md](../CODING_STANDARDS.md#estilos-y-diseño)).
+Diseño de las pantallas del MVP (HU 1.3), hecho en **Google Stitch** con la identidad corporativa de LinkTIC. Sirve de referencia para implementar cada pantalla con las piezas base de `src/ui/components/ui` (ver [CODING_STANDARDS.md](../CODING_STANDARDS.md#estilos-y-diseño)).
 
 **Proyecto en Stitch:** https://stitch.google.com/projects/2521374884465234957 (privado: solo lo ve quien tenga acceso).
 
 ## Identidad visual
 
-Los valores salen de `@theme` en `app/globals.css`; el diseño no introduce colores nuevos.
+Colores y tipografías tomados de **linktic.com** (identidad corporativa de LinkTIC). Los valores salen de `@theme` en `app/globals.css`; el diseño no introduce colores nuevos.
 
 | Uso | Token | Valor |
 |---|---|---|
-| Fondo de la página | `canvas` | `#f4f6fb` |
+| Fondo de la página | `canvas` | `#f4f8fb` |
 | Tarjetas | `surface` | `#ffffff` |
-| Texto | `ink` / `muted` | `#171f31` / `#5d6577` |
-| Marca, acción principal | `brand` / `brand-strong` / `brand-soft` | `#0058f9` / `#0043bd` / `#e2ebff` |
-| Completado | `leaf` / `leaf-strong` / `leaf-soft` | `#00a02a` / `#0b6b1c` / `#dcf7e0` |
-| Error | `danger` / `danger-soft` | `#c0362c` / `#fde8e6` |
+| Texto | `ink` / `muted` | `#001d33` (azul marino) / `#4a5b6b` |
+| Marca, acción principal | `brand` / `brand-strong` / `brand-soft` | `#172f93` / `#0f2070` / `#e3e8fb` |
+| Acento | `accent` / `cyan` | `#0094ff` / `#01d9ff` |
+| Completado | `leaf` / `leaf-strong` / `leaf-soft` | `#5cb85c` / `#2b7a3a` / `#e6f6e6` |
+| Error | `danger` / `danger-soft` | `#c4254a` / `#fde6eb` |
 | Advertencia | `warning` / `warning-soft` | `#8a5a00` / `#fff3d6` |
 | Radios | `card` / `panel` / `control` | 16 / 12 / 10 px |
-| Tipografía | `font-sans` | Inter |
+| Texto y controles | `font-sans` | Satoshi |
+| Títulos (h1–h3) | `font-display` | Clash Display |
+
+Notas: el azul vivo `#0094ff` no alcanza contraste AA con texto blanco, por eso la acción principal usa el azul `#172f93` y `#0094ff` queda para acentos. Los tonos `*-strong`, `danger` y `warning` son derivados para textos legibles. Las fuentes se cargan desde Fontshare (gratuitas); no hay un manual de marca público, así que los valores se midieron en el sitio y conviene validarlos con diseño.
 
 ## Pantallas
 

@@ -1,35 +1,39 @@
+@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&f[]=clash-display@500,600&display=swap");
 @import "tailwindcss";
 
 /*
- * Tema de la app, con los colores del logo de myTask. Cada valor genera sus clases:
+ * Tema de la app, con la identidad corporativa de LinkTIC (colores y tipografías de linktic.com). Cada valor genera sus clases:
  * --color-brand → bg-brand, text-brand, border-brand…  Los estilos de cada pieza van en su componente.
  */
 @theme {
-  --font-sans: "Inter", "Segoe UI Variable", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-sans: "Satoshi", "Segoe UI Variable", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-display: "Clash Display", "Satoshi", system-ui, sans-serif;
 
   /* Superficies y textos */
-  --color-canvas: #f4f6fb;
+  --color-canvas: #f4f8fb;
   --color-surface: #ffffff;
-  --color-soft: #f3f5fb;
-  --color-line: #e1e5ef;
-  --color-ink: #171f31;
-  --color-muted: #5d6577;
+  --color-soft: #eef3f8;
+  --color-line: #dce5ee;
+  --color-ink: #001d33;
+  --color-muted: #4a5b6b;
 
-  /* Marca: azul del logo. El verde indica lo completado. Los tonos oscuros dan contraste a los textos. */
-  --color-brand: #0058f9;
-  --color-brand-strong: #0043bd;
-  --color-brand-soft: #e2ebff;
-  --color-leaf: #00a02a;
-  --color-leaf-strong: #0b6b1c;
-  --color-leaf-soft: #dcf7e0;
+  /* Marca: azul corporativo (#172f93; el azul vivo #0094ff y el cian #01d9ff van de acento). El verde indica lo completado. Los tonos oscuros dan contraste a los textos. */
+  --color-brand: #172f93;
+  --color-brand-strong: #0f2070;
+  --color-brand-soft: #e3e8fb;
+  --color-accent: #0094ff;
+  --color-cyan: #01d9ff;
+  --color-leaf: #5cb85c;
+  --color-leaf-strong: #2b7a3a;
+  --color-leaf-soft: #e6f6e6;
 
   /* Significado */
   --color-warning: #8a5a00;
   --color-warning-soft: #fff3d6;
-  --color-danger: #c0362c;
-  --color-danger-soft: #fde8e6;
-  --color-story: #006b8c;
-  --color-story-soft: #dff4fb;
+  --color-danger: #c4254a;
+  --color-danger-soft: #fde6eb;
+  --color-story: #005f86;
+  --color-story-soft: #d9f7ff;
 
   --radius-card: 16px;
   --radius-panel: 12px;
@@ -39,9 +43,24 @@
 
 /* Solo elementos HTML, nunca clases: las clases de Tailwind siempre les ganan. */
 @layer base {
-  :root { color-scheme: light; }
-  body { @apply min-h-screen bg-canvas font-sans text-ink antialiased; }
-  a { @apply text-brand hover:underline; }
-  code { @apply rounded-lg bg-soft px-1.5 py-0.5 text-sm; }
-  :focus-visible { @apply outline-2 outline-offset-2 outline-brand; }
+  :root {
+    color-scheme: light;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-display;
+  }
+  body {
+    @apply min-h-screen bg-canvas font-sans text-ink antialiased;
+  }
+  a {
+    @apply text-brand hover:underline;
+  }
+  code {
+    @apply rounded-lg bg-soft px-1.5 py-0.5 text-sm;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-brand;
+  }
 }
