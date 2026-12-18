@@ -24,6 +24,17 @@ Colores y tipografías tomados de **linktic.com** (identidad corporativa de Link
 
 Notas: el azul vivo `#0094ff` no alcanza contraste AA con texto blanco, por eso la acción principal usa el azul `#172f93` y `#0094ff` queda para acentos. Los tonos `*-strong`, `danger` y `warning` son derivados para textos legibles. Stitch solo ofrece Google Fonts, así que las pantallas usan Space Grotesk (títulos) y Plus Jakarta Sans (texto) como equivalentes de Clash Display y Satoshi; el código usa las fuentes reales. Las fuentes se cargan desde Fontshare (gratuitas); no hay un manual de marca público, así que los valores se midieron en el sitio y conviene validarlos con diseño.
 
+## Dirección visual
+
+Estilo editorial y tecnológico, para no parecer un dashboard genérico:
+
+- Título grande en cada pantalla, con la línea de tres puntos (`accent`, `cyan` y coral `#fa4362`) como sello de marca.
+- Menos tarjetas con borde: bandas de color, separadores finos, espacio en blanco y jerarquía por tamaño de letra.
+- Inicio con bloque héroe en azul marino, avance del sprint en cian, cifras grandes y reuniones como línea de tiempo.
+- Actividades con encabezado de color por estado y franja coral en los bugs.
+- Barra lateral azul marino con el ítem activo en cian; en móvil, barra inferior flotante.
+- Login a pantalla dividida: azul marino con ilustración de puntos y líneas conectadas, y formulario en blanco.
+
 ## Pantallas
 
 Cada una existe en **escritorio** y **móvil** (390 px). Todas comparten la barra lateral (Inicio, Actividades, Bugs, Informe de horas, Configuración) y la barra superior; en móvil, la barra lateral pasa a una barra de navegación inferior.
