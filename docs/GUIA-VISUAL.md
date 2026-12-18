@@ -1,4 +1,4 @@
-# Diseño de TeamDashboard
+# Guía visual de TeamDashboard
 
 Diseño de las pantallas del MVP (HU 1.3), hecho en **Google Stitch** con la identidad corporativa de LinkTIC. Sirve de referencia para implementar cada pantalla con las piezas base de `src/ui/components/ui` (ver [CODING_STANDARDS.md](../CODING_STANDARDS.md#estilos-y-diseño)).
 
