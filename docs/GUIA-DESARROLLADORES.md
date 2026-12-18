@@ -1,6 +1,6 @@
 # Guía para desarrolladores
 
-Cómo está construida la app, por qué, y cómo trabajar en ella. Para saber *qué hace* cada pestaña, mira
+Cómo está construida la app, por qué, y cómo trabajar en ella. Las convenciones de código, commits y PR están en [CODING_STANDARDS.md](../CODING_STANDARDS.md). Para saber *qué hace* cada pestaña, mira
 [PROYECTO.md](PROYECTO.md).
 
 ---
