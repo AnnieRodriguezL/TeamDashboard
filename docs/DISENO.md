@@ -22,7 +22,7 @@ Colores y tipografías tomados de **linktic.com** (identidad corporativa de Link
 | Texto y controles | `font-sans` | Satoshi |
 | Títulos (h1–h3) | `font-display` | Clash Display |
 
-Notas: el azul vivo `#0094ff` no alcanza contraste AA con texto blanco, por eso la acción principal usa el azul `#172f93` y `#0094ff` queda para acentos. Los tonos `*-strong`, `danger` y `warning` son derivados para textos legibles. Las fuentes se cargan desde Fontshare (gratuitas); no hay un manual de marca público, así que los valores se midieron en el sitio y conviene validarlos con diseño.
+Notas: el azul vivo `#0094ff` no alcanza contraste AA con texto blanco, por eso la acción principal usa el azul `#172f93` y `#0094ff` queda para acentos. Los tonos `*-strong`, `danger` y `warning` son derivados para textos legibles. Stitch solo ofrece Google Fonts, así que las pantallas usan Space Grotesk (títulos) y Plus Jakarta Sans (texto) como equivalentes de Clash Display y Satoshi; el código usa las fuentes reales. Las fuentes se cargan desde Fontshare (gratuitas); no hay un manual de marca público, así que los valores se midieron en el sitio y conviene validarlos con diseño.
 
 ## Pantallas
 
