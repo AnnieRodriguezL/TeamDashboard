@@ -7,6 +7,8 @@ App local que junta tus bugs y HUs de Azure DevOps y tus reuniones de Google Cal
 - crear las tareas en el sprint actual con sus imágenes de prueba,
 - registrar tus horas en RIPOR.
 
+Los estándares de código están en [CODING_STANDARDS.md](CODING_STANDARDS.md) y se validan antes de cada commit.
+
 Para la explicación completa del proyecto (estructura, por qué está hecho así, flujos y configuración), mira
 [docs/PROYECTO.md](docs/PROYECTO.md); también está en la app, en la pestaña **Documentación**.
 
@@ -46,7 +48,7 @@ Las reuniones se leen con un Google Apps Script publicado con **tu** cuenta, as�
 3. **Implementar → Nueva implementación → Aplicación web**: Ejecutar como **Yo**, acceso **Cualquier usuario de Linktic**.
 4. Copia la URL que termina en `/exec` en `GOOGLE_CALENDAR_SCRIPT_URL` del `.env` y reinicia la app.
 
-No pegues el *ID de implementación* en el `.env`: solo la URL.
+No pegues el _ID de implementación_ en el `.env`: solo la URL.
 
 El mismo script busca personas del directorio de Linktic, para mencionarlas en Google Chat y para reasignar en
 **Actividades**. Para eso, en el editor del script: **Servicios (+) → People API → Añadir**, y vuelve a implementar
@@ -71,12 +73,12 @@ Con git ya están excluidos en `.gitignore`.
 
 - **Inicio**: saludo con tu nombre, resumen del día y accesos a cada función.
 - **Actividades**: tus reuniones del día y tus bugs y HUs asignados. Salen los de los estados de `AZDO_BUG_STATES`
-  (y los de la consulta guardada opcional `AZDO_BUGS_QUERY_ID`), y siempre los que están en *En Planeación*.
+  (y los de la consulta guardada opcional `AZDO_BUGS_QUERY_ID`), y siempre los que están en _En Planeación_.
   - Arriba, los indicadores del día, los bloques de la jornada y el avance por estado. La lista se filtra por tipo, texto o número.
   - **Estado**: selector para cambiarlo (En Planeación, En Curso, Entregado, Cerrado).
   - **Asignado a**: buscador con la persona actual; busca en el equipo de Azure y en el directorio de Linktic.
   - Los dos cambios piden confirmación y, al guardarse, la lista se vuelve a pedir a Azure.
-  - *"cambiado hoy"* = el work item tuvo alguna modificación en Azure ese día.
+  - _"cambiado hoy"_ = el work item tuvo alguna modificación en Azure ese día.
 - **Notificar estado de bugs**: arma y envía un mensaje al space de Google Chat (`GOOGLE_CHAT_WEBHOOK_URL`).
   - Se eligen solo bugs o solo HUs (no se mezclan); los que están en Planeación no salen aquí.
   - Opcional (activado por defecto), **pasar a QA en Azure**:
@@ -98,6 +100,7 @@ Con git ya están excluidos en `.gitignore`.
 
   Las imágenes se pueden ir agregando durante el día (archivo, arrastrar o Ctrl+V). Se guardan en
   `.data/evidencias/` y no se pierden al recargar. Lo registrado solo se corrige en la web de RIPOR.
+
 - **Documentación**: muestra [docs/PROYECTO.md](docs/PROYECTO.md) y la [guía para desarrolladores](docs/GUIA-DESARROLLADORES.md).
 
 ## Configuración
@@ -105,12 +108,12 @@ Con git ya están excluidos en `.gitignore`.
 - [config/app.config.json](config/app.config.json): valores del proceso, iguales para todo el equipo (estados, etiquetas, jornada, límites).
 - `.env`: tus secretos y datos personales. Sus valores tienen prioridad. Los opcionales más usados:
 
-| Variable | Por defecto | Para qué |
-|---|---|---|
-| `AZDO_TASK_FINAL_STATE` | `4. Cerrado` | Estado final de las tareas creadas |
-| `AZDO_DELIVERED_STATE` | `3. Entregado` | Estado al pasar a QA desde Notificar |
-| `AZDO_SPRINT_STORY_ID` | — | Fija la HU del sprint (padre de la tarea diaria) |
-| `RIPOR_TASK_ID` | `3036` | Tarea de RIPOR ("Tarea Personalizada") |
+| Variable                | Por defecto    | Para qué                                         |
+| ----------------------- | -------------- | ------------------------------------------------ |
+| `AZDO_TASK_FINAL_STATE` | `4. Cerrado`   | Estado final de las tareas creadas               |
+| `AZDO_DELIVERED_STATE`  | `3. Entregado` | Estado al pasar a QA desde Notificar             |
+| `AZDO_SPRINT_STORY_ID`  | —              | Fija la HU del sprint (padre de la tarea diaria) |
+| `RIPOR_TASK_ID`         | `3036`         | Tarea de RIPOR ("Tarea Personalizada")           |
 
 La lista completa, con las opcionales, está en [docs/PROYECTO.md](docs/PROYECTO.md).
 
