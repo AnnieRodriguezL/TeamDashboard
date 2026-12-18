@@ -1,0 +1,41 @@
+# Diseño de TeamDashboard
+
+Diseño de las pantallas del MVP (HU 1.3), hecho en **Google Stitch** a partir del tema que ya usa la app. Sirve de referencia para implementar cada pantalla con las piezas base de `src/ui/components/ui` (ver [CODING_STANDARDS.md](../CODING_STANDARDS.md#estilos-y-diseño)).
+
+**Proyecto en Stitch:** https://stitch.google.com/projects/2521374884465234957 (privado: solo lo ve quien tenga acceso).
+
+## Identidad visual
+
+Los valores salen de `@theme` en `app/globals.css`; el diseño no introduce colores nuevos.
+
+| Uso | Token | Valor |
+|---|---|---|
+| Fondo de la página | `canvas` | `#f4f6fb` |
+| Tarjetas | `surface` | `#ffffff` |
+| Texto | `ink` / `muted` | `#171f31` / `#5d6577` |
+| Marca, acción principal | `brand` / `brand-strong` / `brand-soft` | `#0058f9` / `#0043bd` / `#e2ebff` |
+| Completado | `leaf` / `leaf-strong` / `leaf-soft` | `#00a02a` / `#0b6b1c` / `#dcf7e0` |
+| Error | `danger` / `danger-soft` | `#c0362c` / `#fde8e6` |
+| Advertencia | `warning` / `warning-soft` | `#8a5a00` / `#fff3d6` |
+| Radios | `card` / `panel` / `control` | 16 / 12 / 10 px |
+| Tipografía | `font-sans` | Inter |
+
+## Pantallas
+
+Cada una existe en **escritorio** y **móvil** (390 px). Todas comparten la barra lateral (Inicio, Actividades, Bugs, Informe de horas, Configuración) y la barra superior; en móvil, la barra lateral pasa a una barra de navegación inferior.
+
+| Pantalla | Qué muestra | Estados diseñados |
+|---|---|---|
+| Login | Acceso con Google, solo cuentas corporativas | Error de cuenta fuera de la empresa |
+| Inicio | Saludo, cuatro indicadores, reuniones del día, accesos directos | Sin reuniones |
+| Actividades | Tablero por estado y tabla con acciones en lote | Vacío y cargando (esqueletos) |
+| Bugs | Crear tarea de bug o de PR, con evidencias | Error de conexión con Azure, confirmación antes de escribir |
+| Informe de horas | Jornada, bloques del día y registro en RIPOR | Día ya registrado, vacío, sesión de RIPOR vencida, confirmación irreversible |
+| Configuración | Perfil, apariencia y conexiones | Conexión vencida |
+
+## Reglas al implementar
+
+- Usar las piezas base (`Button`, `Card`, `Field`, `Input`, `Table`, `Badge`, `Alert`, `Stat`, `Tabs`, `EmptyState`, `Progress`); si falta una variante, agregarla a la pieza y a su story, no estilos sueltos.
+- En móvil las tablas se muestran como fichas: `Table` y `TableRow` ya lo hacen con `max-md`.
+- Toda acción que escribe en Azure o RIPOR pide confirmación (`confirmAction`).
+- Los diseños son una guía visual: lo que se implementa son los criterios de aceptación de cada HU.
