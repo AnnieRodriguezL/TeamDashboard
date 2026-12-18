@@ -48,6 +48,19 @@ Cada una existe en **escritorio** y **móvil** (390 px). Todas comparten la barr
 | Informe de horas | Jornada, bloques del día y registro en RIPOR | Día ya registrado, vacío, sesión de RIPOR vencida, confirmación irreversible |
 | Configuración | Perfil, apariencia y conexiones | Conexión vencida |
 
+## Vista de las pantallas
+
+Imágenes renderizadas desde la exportación de Stitch (carpeta [`guia-visual/`](guia-visual/)). Si cambia el diseño en Stitch, hay que volver a exportarlas.
+
+| Pantalla | Escritorio | Móvil (390 px) |
+|---|---|---|
+| Login | [![Login en escritorio](guia-visual/login-escritorio.png)](guia-visual/login-escritorio.png) | [![Login en móvil](guia-visual/login-movil.png)](guia-visual/login-movil.png) |
+| Inicio | [![Inicio en escritorio](guia-visual/inicio-escritorio.png)](guia-visual/inicio-escritorio.png) | [![Inicio en móvil](guia-visual/inicio-movil.png)](guia-visual/inicio-movil.png) |
+| Actividades | [![Actividades en escritorio](guia-visual/actividades-escritorio.png)](guia-visual/actividades-escritorio.png) | [![Actividades en móvil](guia-visual/actividades-movil.png)](guia-visual/actividades-movil.png) |
+| Bugs | [![Bugs en escritorio](guia-visual/bugs-escritorio.png)](guia-visual/bugs-escritorio.png) | [![Bugs en móvil](guia-visual/bugs-movil.png)](guia-visual/bugs-movil.png) |
+| Informe de horas | [![Informe de horas en escritorio](guia-visual/informe-horas-escritorio.png)](guia-visual/informe-horas-escritorio.png) | [![Informe de horas en móvil](guia-visual/informe-horas-movil.png)](guia-visual/informe-horas-movil.png) |
+| Configuración | [![Configuración en escritorio](guia-visual/configuracion-escritorio.png)](guia-visual/configuracion-escritorio.png) | [![Configuración en móvil](guia-visual/configuracion-movil.png)](guia-visual/configuracion-movil.png) |
+
 ## Reglas al implementar
 
 - Usar las piezas base (`Button`, `Card`, `Field`, `Input`, `Table`, `Badge`, `Alert`, `Stat`, `Tabs`, `EmptyState`, `Progress`); si falta una variante, agregarla a la pieza y a su story, no estilos sueltos.
